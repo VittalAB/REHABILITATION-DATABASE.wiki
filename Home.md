@@ -8,3 +8,4 @@ Welcome to the WEB-APPLICATION wiki!
 C:\xampp\htdocs
 
 #### And then open xampp control panel and then check start wrt apache server and mysql your page will be loaded in the browser.
+![You would probably get like this .](https://github.com/VittalAB/WEB-APPLICATION/blob/main/Screenshot%20(2411).png)

@@ -16,7 +16,7 @@ Open XAMPP control panel and start apache server and MySQL server.
 
 ![Backend connection](https://github.com/VittalAB/WEB-APPLICATION/blob/main/Screenshot%20(2411).png)
 
-Enter URL localhost:8081/phpmyadmin in your browser (Check the port number in my case it is 8081 it might be 8080 in your system it is shown in XAMPP control panel)
+**Enter URL localhost:8081/phpmyadmin in your browser (Check the port number in my case it is 8081 it might be 8080 in your system it is shown in XAMPP control panel)**
 
 ![Database table](https://github.com/VittalAB/WEB-APPLICATION/blob/main/Database%20table.jpg)
 

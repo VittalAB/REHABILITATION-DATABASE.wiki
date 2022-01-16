@@ -6,7 +6,7 @@ I have used PHP as my server side language there are many more like python , jav
 
 
 
-Here you can find all server side scripts
+Here you can find all [Server Side Scripts](https://github.com/VittalAB/WEB-APPLICATION/tree/main/Server%20Scripts).
 
 * Place all the server side scripts in one folder and name that folder it very important to remember that name because it is used to execute.
 * Now place the above folder in **htdocs** folder of **xampp** directory in your C drive or installation location.
